@@ -17,7 +17,7 @@ ROMs, keinen Quellcode und keine Build-Werkzeuge.
 
 Die Patches setzen die **englische Shin-Pokémon-ROM v1.25.0 (Master)** voraus,
 also das Ergebnis von jojobear13s offiziellem Upstream-Patch auf einer
-rechtmäßigen USA-Red-/Blue-ROM.
+rechtmäßigen USA-Red-/Blue-ROM. Die übrigen Varianten (u. a. Grün, Japanese Red/Blue, Lite und `_origback`) sind bisher nicht Bestandteil der Übersetzung.
 
 ## Voraussetzungen
 
