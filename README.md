@@ -69,10 +69,6 @@ Erwartete SHA256 der fertigen deutschen ROMs:
 Die fertigen `.gbc`-Dateien können in einem Game-Boy-/GBC-Emulator (z. B.
 Gearboy oder einem BPS-/Emulator-fähigen Setup) geladen werden.
 
-## Umfang
-
-Übersetzt ist der Master-Zweig von Shin Pokémon (Rot/Blau). Es gibt keine Patches für Lite, Green, Japanese Red/Blue oder _origback.
-
 ## Credits & Danksagung
 
 - **Shin Pokémon:** jojobear13 und das Shin-Pokémon-Team –
