@@ -1,4 +1,4 @@
-# Shin Pokémon Rot/Blau – Deutsche Lokalisierung (BPS-Patches)
+# Shin Pokémon Rot/Blau – Deutsche Lokalisierung
 
 Deutsche Übersetzung von **Shin Pokémon** (Master-Zweig, Version 1.25.0) als
 BPS-Patches. Dieses Repository enthält **nur Patches und diese README** – keine
