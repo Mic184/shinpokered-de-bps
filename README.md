@@ -4,7 +4,7 @@ Deutsche Übersetzung von **Shin Pokémon** (Master-Zweig, Version 1.25.0) als
 BPS-Patches. Dieses Repository enthält **nur Patches und diese README** – keine
 ROMs, keinen Quellcode und keine Build-Werkzeuge.
 
-- In-Game-Version bleibt unverändert: **`v1.25.0M`** (`HACK_VERSION = 16`)
+- In-Game-Version bleibt unverändert: **`v1.25.0M`**
 - Stand: 24.12.2026
 
 ## Inhalte
