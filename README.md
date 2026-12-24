@@ -10,10 +10,17 @@ ROMs, keinen Quellcode und keine Build-Werkzeuge.
 
 ## Inhalte
 
-| Datei | Ziel-ROM | Patch-SHA256 |
-|---|---|---|
-| `shin_pokemon_red_de_v1.25.0M-de.261224.bps` | Pokémon Rot (DE-Shin) | `3d12d27818ba5f478f011bb1eebe0728817cf68886a0a0b2f112177cb47be965` |
-| `shin_pokemon_blue_de_v1.25.0M-de.261224.bps` | Pokémon Blau (DE-Shin) | `d2ea7e081b4c667715801a5c549197781d11243b6cbbc884ea7c35538d024605` |
+| Datei                                         | Ziel-ROM     |
+| --------------------------------------------- | ------------ |
+| `shin_pokemon_red_de_v1.25.0M-de.261224.bps`  | Pokémon Rot  |
+| `shin_pokemon_blue_de_v1.25.0M-de.261224.bps` | Pokémon Blau |
+
+SHA256 der Patches:
+
+```text
+3d12d27818ba5f478f011bb1eebe0728817cf68886a0a0b2f112177cb47be965  shin_pokemon_red_de_v1.25.0M-de.261224.bps
+d2ea7e081b4c667715801a5c549197781d11243b6cbbc884ea7c35538d024605  shin_pokemon_blue_de_v1.25.0M-de.261224.bps
+```
 
 Die Patches setzen die **englische Shin-Pokémon-ROM v1.25.0 (Master)** voraus,
 also das Ergebnis von jojobear13s offiziellem Upstream-Patch auf einer
