@@ -69,22 +69,9 @@ Erwartete SHA256 der fertigen deutschen ROMs:
 Die fertigen `.gbc`-Dateien können in einem Game-Boy-/GBC-Emulator (z. B.
 Gearboy oder einem BPS-/Emulator-fähigen Setup) geladen werden.
 
-## Umfang & Hinweise
+## Umfang
 
-- Übersetzt ist der **Master-Zweig** von Shin Pokémon (Rot/Blau). Es gibt
-  **keine** Patches für Lite, Green, Japanese Red/Blue oder `_origback`.
-- Getestet wurde die Kompatibilität mit:
-  - Shin-DE ↔ Shin-EN: Link-Kampf und Trading
-  - Orig-DE ↔ Orig-EN: Trading-Baseline
-  - Shin-EN ↔ Orig-EN: Trading
-  - Link-Kampf zwischen Shin und Original-ROMs ist durch den
-    Shin-Master-Handshake absichtlich blockiert (kein Fehler der Übersetzung).
-- Shins interne `EmulatorChecks` bleiben unverändert aktiv. In Gearboy kann
-  daher die bekannte Mode-3-Meldung erscheinen; das Spiel läuft weiter.
-- Die Prüfung erfolgte automatisiert in Gearboy; physische Hardware, SGB und
-  physischer Drucker wurden nicht getestet.
-- Die Patches enthalten ausschließlich die Änderungen gegenüber der offiziellen
-  Shin-EN-ROM v1.25.0. Sie enthalten weder ROMs noch Quellcode.
+Übersetzt ist der Master-Zweig von Shin Pokémon (Rot/Blau). Es gibt keine Patches für Lite, Green, Japanese Red/Blue oder _origback.
 
 ## Credits & Danksagung
 
