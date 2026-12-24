@@ -31,43 +31,10 @@ Du benötigst:
    - [Upstream-Release 1.25.0](https://github.com/jojobear13/shinpokered/releases/tag/1.25.0)
    - Red: `shin_pokemon_red_v1.25.0.260318.bps`
    - Blue: `shin_pokemon_blue_v1.25.0.260318.bps`
-3. Einen BPS-fähigen Patcher, z. B. [Flips](https://github.com/Alcaro/Flips)
+## Anwendung
 
-## Anwendung (zwei Schritte)
-
-Die BPS-Patches prüfen die CRC32 der Ausgangs-ROM. Eine falsche oder beschädigte
-ROM wird abgelehnt.
-
-### Schritt 1: USA-ROM → Shin Pokémon EN v1.25.0
-
-Wende den offiziellen jojobear13-BPS-Patch auf deine USA-ROM an:
-
-```sh
-flips --apply shin_pokemon_red_v1.25.0.260318.bps pokemon_red_usa.gbc shin_en_red.gbc
-flips --apply shin_pokemon_blue_v1.25.0.260318.bps pokemon_blue_usa.gbc shin_en_blue.gbc
-```
-
-Erwartete CRC32 der Zwischen-ROMs:
-
-- Shin EN Red: `699F59EF`
-- Shin EN Blue: `EBA69FDD`
-
-### Schritt 2: Shin EN → Deutsche Shin-ROM
-
-Wende unseren deutschen Patch auf die Shin-EN-ROM an:
-
-```sh
-flips --apply shin_pokemon_red_de_v1.25.0M-de.261224.bps shin_en_red.gbc shin_de_red.gbc
-flips --apply shin_pokemon_blue_de_v1.25.0M-de.261224.bps shin_en_blue.gbc shin_de_blue.gbc
-```
-
-Erwartete SHA256 der fertigen deutschen ROMs:
-
-- Red: `2c910b3943cc7d6145d3722ae37fc40aa887668f8f010df51d05b1e03f0b0db6`
-- Blue: `e2b1e878c5f54f8628e244e5b5dee34839737029da57b0acaa89b50c8c7e4336`
-
-Die fertigen `.gbc`-Dateien können in einem Game-Boy-/GBC-Emulator (z. B.
-Gearboy oder einem BPS-/Emulator-fähigen Setup) geladen werden.
+1. USA-ROM mit dem offiziellen jojobear13-BPS-Patch zu Shin Pokémon EN v1.25.0 patchen.
+2. Die resultierende Shin-EN-ROM mit dem passenden deutschen BPS-Patch patchen.
 
 ## Credits & Danksagung
 
