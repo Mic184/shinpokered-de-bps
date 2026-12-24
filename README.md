@@ -31,6 +31,7 @@ Du benötigst:
    - [Upstream-Release 1.25.0](https://github.com/jojobear13/shinpokered/releases/tag/1.25.0)
    - Red: `shin_pokemon_red_v1.25.0.260318.bps`
    - Blue: `shin_pokemon_blue_v1.25.0.260318.bps`
+
 ## Anwendung
 
 1. USA-ROM mit dem offiziellen jojobear13-BPS-Patch zu Shin Pokémon EN v1.25.0 patchen.
