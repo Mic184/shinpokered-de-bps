@@ -69,3 +69,7 @@ Rechteinhaber bleiben unberührt.
 Dieses Repository verteilt **keine ROMs und keinen Quellcode**, sondern nur
 BPS-Patches. Die Nutzer müssen eigene, rechtmäßige ROM-Kopien besitzen und
 wenden die Patches selbst an.
+
+---
+
+Frohe Weihnachten! 🎄
