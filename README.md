@@ -5,7 +5,7 @@ BPS-Patches. Dieses Repository enthält **nur Patches und diese README** – kei
 ROMs, keinen Quellcode und keine Build-Werkzeuge.
 
 - In-Game-Version bleibt unverändert: **`v1.25.0M`**
-- Stand: 24.12.2026
+- Stand: 26.12.2026
 
 ## Inhalte
 
@@ -17,8 +17,8 @@ ROMs, keinen Quellcode und keine Build-Werkzeuge.
 SHA256 der Patches:
 
 ```text
-3d12d27818ba5f478f011bb1eebe0728817cf68886a0a0b2f112177cb47be965  shin_pokemon_red_de_v1.25.0M-de.261224.bps
-d2ea7e081b4c667715801a5c549197781d11243b6cbbc884ea7c35538d024605  shin_pokemon_blue_de_v1.25.0M-de.261224.bps
+f4c3904809dbd557edd0f6e7adfb723a72ae8bc9b886c1f4fd68db395b3ea565  shin_pokemon_red_de_v1.25.0M-de.261224.bps
+da08fa0d36c2167f21e333ea384ebf5cd558e0ed460d1c2127f34937665fb515  shin_pokemon_blue_de_v1.25.0M-de.261224.bps
 ```
 
 Die Patches setzen die **englische Shin-Pokémon-ROM v1.25.0 (Master)** voraus,
